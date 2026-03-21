@@ -10,14 +10,14 @@
     "server": "nodemon server.js"
   },
   "dependencies": {
-    "@google/gemini-cli": "^0.8.1",
+    "@google/gemini-cli": "^0.34.0",
     "@google/genai": "^1.0.1",
     "@google/generative-ai": "^0.24.1",
     "base64-js": "^1.5.1",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "firebase": "^12.3.0",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.1.1",
     "qrcode": "^1.5.4"
   },
   "devDependencies": {
